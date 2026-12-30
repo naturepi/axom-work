@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  --ink: #142333;
+  --text: #384b59;
+  --muted: #5e7080;
+  --paper: #fff;
+  --line: #dce4ed;
+  --link: #046ba7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f1f5f9;
+    --text: #c6d2de;
+    --muted: #a2b4c6;
+    --paper: #101317;
+    --line: #313943;
+    --link: #79c7ff;
+  }
+}
+body {
+  max-width: 43rem;
+  margin: auto;
+  padding: 1.5rem max(1.25rem, 5vw) 5rem;
+  font: 1.0625rem/1.65 system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem }
+header { justify-content: space-between; padding-bottom: .7rem }
+strong, h1, h2, nav span { color: var(--ink) }
+strong { font-size: 1.22rem; letter-spacing: -.03em }
+nav, small { font-size: .91rem; color: var(--muted) }
+nav a, nav span { display: inline-block; padding: .65rem 0 }
+a { color: var(--link); text-underline-offset: .22em }
+nav a { text-decoration: none }
+a:hover, a:focus-visible { text-decoration: underline }
+.pages { border-block: 1px solid var(--line); font-weight: 550 }
+.pages span { box-shadow: inset 0 -2px var(--link) }
+h1 { font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.15; margin: 2.5rem 0 .5rem; letter-spacing: -.035em }
+h2 { margin: 1.85rem 0 .4rem; font-size: 1.23rem; line-height: 1.4 }
+p { margin: 0 }
+.contact { display: inline-block; margin-top: 1rem; padding: .65rem 0; font-weight: 600 }
